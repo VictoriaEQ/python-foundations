@@ -1,4 +1,4 @@
-Lecture 01 - Functions & Variables
+Lecture 01 - Notes - Functions & Variables
 
 Command **code hello.py** opens a new file.
 
@@ -28,7 +28,7 @@ TYPES OF DATA
 STR → Sequences of text
 
 
-ANALYSIS - From the official documentation: 
+ANALYSIS - From the official documentation: [docs.python.org/3/builtins/functions.html#print](https://docs.python.org/3/builtins/functions.html#print) 
 
 print(*objects, sep=' ', end='\n', file=None, flush=False)
 
@@ -40,3 +40,10 @@ Parameter 3 - end='\n' → Default value of end is \n. Means new line and it's a
 
 
 POSITIONAL PARAMETERS → Values that are passed to print. The first thing that is passed to print gets printed first and so forth.
+
+NAMED PARAMETERS → Like sep or end. They are optional because they can be passed at the print statement and they can also be used by name. 
+
+
+STRING MANIPULATION - REFORMATTING
+
+[docs.python.org/3/builtins/stdtypes.html#string-methods](https://docs.python.org/3/builtins/stdtypes.html#string-methods)
