@@ -1,4 +1,3 @@
-
 # Naming Conventions and Identifier Styles
 
 Naming conventions are standardized practices used to define how identifiers are named in source code, directories, files, and software projects. Consistent naming improves code readability, maintainability, and collaboration across development teams.
