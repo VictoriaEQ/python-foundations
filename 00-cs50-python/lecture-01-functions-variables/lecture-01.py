@@ -1,4 +1,6 @@
-"""
+# CS50 - Introduction to Programming with Python
+# LECTURE 01 - Functions and Variables - Exercises
+
 # Exercise 1
 print("Hello World!")
 
@@ -146,7 +148,7 @@ def hello(to="world"):
     print("Hello,", to)
 
 main()
-"""
+
 
 # Exercise 19 - Returning values from functions
 def main():
