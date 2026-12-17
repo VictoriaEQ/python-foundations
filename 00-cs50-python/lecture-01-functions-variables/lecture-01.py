@@ -1,3 +1,4 @@
+"""
 # Exercise 1
 print("Hello World!")
 
@@ -58,3 +59,15 @@ name = input("What's your name? ").strip().title()
 # Split user's name into first name and last name
 name.split(" ")
 print(f"hello, {name}")
+
+
+# Exercise 9
+name = input("What's your name? ").strip().title()
+
+# Split user's name into first name and last name
+first, last = name.split(" ")
+print(f"hello, {first}")
+"""
+
+# Exercise 10
+
