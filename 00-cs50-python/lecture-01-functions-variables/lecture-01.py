@@ -135,7 +135,7 @@ def hello(to="World"):
 hello()
 name = input("What's your name? ")
 hello(name)
-"""
+
 
 # Exercise 18 - Functions
 def main():
@@ -144,5 +144,16 @@ def main():
 
 def hello(to="world"):
     print("Hello,", to)
+
+main()
+"""
+
+# Exercise 19 - Returning values from functions
+def main():
+    x = int(input("What's x? "))
+    print("x squared is", square(x))
+
+def square(n):
+    return n * n    # Other options: 1) n ** 2 - 2) return pow(n,2)
 
 main()
