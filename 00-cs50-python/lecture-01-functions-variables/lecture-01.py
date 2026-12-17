@@ -97,3 +97,23 @@ x = int(input("What's x? "))
 y = int(input("What's y? "))
 
 print(x + y)
+
+
+# Exercise 14 - Float and round()
+x = float(input("What's x? "))
+y = float(input("What's y? "))
+
+z = round(x + y)
+
+print(f"{z:,}")
+
+
+# Exercise 15 - Float and division
+x = float(input("What's x? "))
+y = float(input("What's y? "))
+
+# z = round(x / y, 2)     First parameter is the division and the second parameter is 2.
+# print(z)
+
+z = x / y
+print(f"{z:.2f}")
