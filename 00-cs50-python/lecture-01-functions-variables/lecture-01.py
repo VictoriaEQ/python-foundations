@@ -1,3 +1,4 @@
+"""
 # Exercise 1
 print("Hello World!")
 
@@ -117,3 +118,31 @@ y = float(input("What's y? "))
 
 z = x / y
 print(f"{z:.2f}")
+
+
+# Exercise 16 - Functions
+def hello(to):
+    print("Hello,", to)
+
+name = input("What's your name? ")
+hello(name)
+
+
+# Exercise 17 - Functions
+def hello(to="World"):
+    print("Hello,", to)
+
+hello()
+name = input("What's your name? ")
+hello(name)
+"""
+
+# Exercise 18 - Functions
+def main():
+    name = input("What's your name? ")
+    hello(name)
+
+def hello(to="world"):
+    print("Hello,", to)
+
+main()
