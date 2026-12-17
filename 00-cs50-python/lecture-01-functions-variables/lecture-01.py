@@ -1,4 +1,3 @@
-"""
 # Exercise 1
 print("Hello World!")
 
@@ -67,7 +66,34 @@ name = input("What's your name? ").strip().title()
 # Split user's name into first name and last name
 first, last = name.split(" ")
 print(f"hello, {first}")
-"""
 
-# Exercise 10
 
+# Exercise 10 - Calculator
+x = 1
+y = 2
+
+z = x + y
+print(z)
+
+
+# Exercise 11 - Calculator
+x = input("What's x? ")
+y = input("What's y? ")
+
+z = x + y   # 1 + 2
+print(z)    # 12
+
+
+# Exercise 12 - Integer
+x = input("What's x? ")
+y = input("What's y? ")
+
+z = int(x) + int(y)
+print(z)
+
+
+# Exercise 13 - Integer - Nesting of functions
+x = int(input("What's x? "))
+y = int(input("What's y? "))
+
+print(x + y)
