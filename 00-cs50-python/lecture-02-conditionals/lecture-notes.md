@@ -14,9 +14,12 @@ Python comes with a lot of built-in syntax operators:
 
 
 2 THE IF STATEMENT AND BOOLEAN EXPRESSIONS
-
-
-
+(Complete with an 'if' definition)
+In the following example:
+if x < y:
+    print("x is less than y")
+The expresion: x < y is a boolean expression and it's a question that has a yes or no answer or technically a true or false answer.
+The indentation tells Python that the print line should only be executed if the answer to the if line is in fact True.
 
 
 
