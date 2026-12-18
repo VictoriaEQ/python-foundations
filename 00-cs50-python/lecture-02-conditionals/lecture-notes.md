@@ -28,9 +28,14 @@ The flowchart is a diagram of the exercise logic and more technically it shows t
 It's kind of a succint one it's a conjunction between ELSE-IF which allows us to ask a question that takes into account whether or not a previous question had a true or false answer.
 
 
+4 THE ELSE CATCHALL
+In the case of the exercise with 3 elif, even though is logically correct it's not optimal design of the code. Logically if the two conditionals evalutate to false there is only one conditional that will evaluate to true. Once the first two scenarios are ruled out logically it's got to be the case that X must equal Y if it wasn't the case that it's less or grater than.
+
+ELSE works as a catchall.
+Using it allows to decrease the complexity of a program in the diagram perspective. The first one only using IF was long and stringy with lots of unnecessarily questions. The ELIF diagram was a little shorter and using ELSE allows the code to be more readable and simple.
 
 
-4 The else catchall
+
 5 Logical or operator
 6 Logical and operator
 7 Parity check example (odd/even)
