@@ -21,17 +21,15 @@ if x < y:
 The expresion: x < y is a boolean expression and it's a question that has a yes or no answer or technically a true or false answer.
 The indentation tells Python that the print line should only be executed if the answer to the if line is in fact True.
 
+The flowchart is a diagram of the exercise logic and more technically it shows the program's control flow: that is the ability of you and code to control the flow of a program generally from top to bottom.
+
+
+3 CHAINING CONDITIONS WITH ELIF
+It's kind of a succint one it's a conjunction between ELSE-IF which allows us to ask a question that takes into account whether or not a previous question had a true or false answer.
 
 
 
 
-
-
-
-
-
-
-3 Chaining conditions with elif
 4 The else catchall
 5 Logical or operator
 6 Logical and operator
