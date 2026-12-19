@@ -35,9 +35,26 @@ ELSE works as a catchall.
 Using it allows to decrease the complexity of a program in the diagram perspective. The first one only using IF was long and stringy with lots of unnecessarily questions. The ELIF diagram was a little shorter and using ELSE allows the code to be more readable and simple.
 
 
+5 LOGICAL OR OPERATOR
+The OR operator evaluates to true if at least one of its operands is true, and only returns false when both operands are false.
+In the pictorical representation thereof the first question that evaluates first if x < y. If it's true will print "x is not equal to y". If it false, it will evaluate the OR operator and we will evaluate x > y then. If it's true it will print the same again, but if it's false it will go to the 'else' portion of the conditional (that route being the false one) and will print 'x is equal to y'.
 
-5 Logical or operator
+In programming, the dev shoul ask themselves if I could improve the code further, it could be subtle but could I improve the design. Could I ask fewer questions, could I tighten it up so to speak.
+
+In the fourth image, The != operator is the not-equal-to (inequality) comparison operator: it checks whether two values are different and returns true (or True) if they aren't equal, and false (or False) if they are.
+
+Just as the code is getting a little more compact with fewer and fewer characters so are these diagrams, these flowcharts capturing the relative simplification of each of those programs too.
+
+NOTE ASIDE - Python enforces the indentation requrirement. One of the features arguably of Python is that it makes you indent your code or it will not work.
+
+
 6 Logical and operator
+
+
+
+
+
+
 7 Parity check example (odd/even)
 8 Pythonic code design for conditionals
 9 The match statement
