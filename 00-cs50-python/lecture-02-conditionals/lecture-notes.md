@@ -48,8 +48,15 @@ Just as the code is getting a little more compact with fewer and fewer character
 NOTE ASIDE - Python enforces the indentation requrirement. One of the features arguably of Python is that it makes you indent your code or it will not work.
 
 
-6 Logical and operator
+6 LOGICAL AND OPERATOR
+The AND operator is a logical (or bitwise) operator that evaluates to true only when all of its conditions are true.
+The and operator in Python is a logical operator used to combine two or more conditional expressions, returning True only if all operands evaluate to true.
 
+NOTE ASIDE - It's very easy for the code to have lots of elif inside the if-else. So the question still remains: even though the code is correct can we tighten it up can we reduce the probability of bugs now or down the line, can we increase the readability of it and can we increase the efficiency of it. Can we get the computer to have to answer fewer questoins and still get the same result?
+
+Exercise 9 - Ask the same number of questions but it's doing a little more succinctly still.
+
+Exercise 10 - Instead of asking two questions every time, checking the lower bound and the upper bound of that range it's more optimal. It introduces a minor optimization that allows us to ask fewer questions but it's making the code arguably a little more readable, certainly more succint and then hopefully more maintanble longer term.
 
 
 
