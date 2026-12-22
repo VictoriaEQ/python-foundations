@@ -174,3 +174,38 @@ def is_even(n):
     return n % 2 == 0
 
 main()
+
+
+# Exercise 15 - MATCH STATEMENT
+name = input("What's your name? ")
+
+"""
+Version 1
+if name == "Harry Potter" or name == "Hermione Granger" or name == "Ron Weasley":
+    print("Gryffindor")
+elif name == "Draco Malfoy":
+    print("Slytherin")
+else:
+    print("Who?")
+
+Version 2
+match name:
+    case "Harry Potter":
+        print("Gryffindor")
+    case "Hermione Granger":
+        print("Gryffindor")
+    case "Ron Weasly":
+            print("Gryffindor")
+    case "Draco Malfoy":
+            print("Slytherin")
+    case _:
+        print("Who?")"""
+
+# Version 3
+match name:
+    case "Harry Potter" | "Hermione Granger" | "Ron Weasley":
+        print("Gryffindor")
+    case "Draco Malfoy":
+            print("Slytherin")
+    case _:
+        print("Who?")
