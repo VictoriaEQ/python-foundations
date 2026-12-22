@@ -61,5 +61,10 @@ The operator used in this case it's called modulo operator (%): is used to calcu
 In Exercise 12, it's used a function as the boolean expression but that's ok because the function is prepared to return True if it's even or returns False if it's odd. And that's all I need in a conditional to make a decision to print Even or Odd.
 
 
-8 Pythonic code design for conditionals
+8 PYTHONIC CODE DESIGN FOR CONDITIONALS
+- Condense the if-else statement in return (Exercise 13)
+- In Exercise 14, n % 2 == 0 either does or not have a remainder of zero. If it does, the answer is true. So just return the question. You don't have to wrap it explicity with an if-else.
+
+
+
 9 The match statement
