@@ -5,13 +5,13 @@ LECTURE 02 - Conditionals - Notes
 Conditionals allow you to take the proverbial forks in the road withing your own code logically. They allow to ask questions and answer those quetstions in order to decide do you want to execute one line or code or another instead.
 
 Python comes with a lot of built-in syntax operators:
-> → greater than
->= → (greater than or equal to)
-< → (less than)
-<= → (less than or equal to)
-== → (comparison)
-!= → (not equal to)
 
+> → greater than
+> = → greater than or equal to
+> < → less than
+> <= → less than or equal to
+> == → comparison
+> != → not equal to
 
 2 THE IF STATEMENT AND BOOLEAN EXPRESSIONS
 (Complete with an 'if' definition)
@@ -23,17 +23,14 @@ The indentation tells Python that the print line should only be executed if the 
 
 The flowchart is a diagram of the exercise logic and more technically it shows the program's control flow: that is the ability of you and code to control the flow of a program generally from top to bottom.
 
-
 3 CHAINING CONDITIONS WITH ELIF
 It's kind of a succint one it's a conjunction between ELSE-IF which allows us to ask a question that takes into account whether or not a previous question had a true or false answer.
-
 
 4 THE ELSE CATCHALL
 In the case of the exercise with 3 elif, even though is logically correct it's not optimal design of the code. Logically if the two conditionals evalutate to false there is only one conditional that will evaluate to true. Once the first two scenarios are ruled out logically it's got to be the case that X must equal Y if it wasn't the case that it's less or grater than.
 
 ELSE works as a catchall.
 Using it allows to decrease the complexity of a program in the diagram perspective. The first one only using IF was long and stringy with lots of unnecessarily questions. The ELIF diagram was a little shorter and using ELSE allows the code to be more readable and simple.
-
 
 5 LOGICAL OR OPERATOR
 The OR operator evaluates to true if at least one of its operands is true, and only returns false when both operands are false.
@@ -47,7 +44,6 @@ Just as the code is getting a little more compact with fewer and fewer character
 
 NOTE ASIDE - Python enforces the indentation requrirement. One of the features arguably of Python is that it makes you indent your code or it will not work.
 
-
 6 LOGICAL AND OPERATOR
 The AND operator is a logical (or bitwise) operator that evaluates to true only when all of its conditions are true.
 The and operator in Python is a logical operator used to combine two or more conditional expressions, returning True only if all operands evaluate to true.
@@ -58,10 +54,12 @@ Exercise 9 - Ask the same number of questions but it's doing a little more succi
 
 Exercise 10 - Instead of asking two questions every time, checking the lower bound and the upper bound of that range it's more optimal. It introduces a minor optimization that allows us to ask fewer questions but it's making the code arguably a little more readable, certainly more succint and then hopefully more maintanble longer term.
 
+7 PARITY CHECK EXAMPLE (ODD/EVEN)
+It's a program that refers whether a number is even or odd.
+The operator used in this case it's called modulo operator (%): is used to calculate the reaminder when dividing one number by another number.
+
+In Exercise 12, it's used a function as the boolean expression but that's ok because the function is prepared to return True if it's even or returns False if it's odd. And that's all I need in a conditional to make a decision to print Even or Odd.
 
 
-
-
-7 Parity check example (odd/even)
 8 Pythonic code design for conditionals
 9 The match statement
