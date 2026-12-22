@@ -146,3 +146,31 @@ def is_even(n):
         return False
 
 main()
+
+
+# Exercise 13 - PYTHONIC CODE DESIGN
+def main():
+    x = int(input("What's x? "))
+    if is_even(x):
+        print("Even")
+    else:
+        print("Odd")
+
+def is_even(n):
+    return True if n % 2 == 0 else False
+
+main()
+
+
+# Exercise 14 - PYTHONIC CODE DESIGN
+def main():
+    x = int(input("What's x? "))
+    if is_even(x):
+        print("Even")
+    else:
+        print("Odd")
+
+def is_even(n):
+    return n % 2 == 0
+
+main()
