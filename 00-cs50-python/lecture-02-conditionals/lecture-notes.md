@@ -66,5 +66,6 @@ In Exercise 12, it's used a function as the boolean expression but that's ok bec
 - In Exercise 14, n % 2 == 0 either does or not have a remainder of zero. If it does, the answer is true. So just return the question. You don't have to wrap it explicity with an if-else.
 
 
-
-9 The match statement
+9 THE MATCH STATEMENT
+It uses the same idea of a conditional whereby you do something optionally based on the answer to some boolean expression. The keyword used for this is 'match'. It's similar to switch in other languages.
+For: case _: this means that can evaluates whatever case that has not yet been handled.
