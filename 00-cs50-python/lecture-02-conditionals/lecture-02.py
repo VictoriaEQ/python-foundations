@@ -120,3 +120,29 @@ elif score >= 60:
     print("Grade: D")
 else:
     print("Grade: F")
+
+
+# Exercise 11 - PARITY
+x = int(input("What's x? "))
+
+if x % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
+
+
+# Exercise 12 - PARITY
+def main():
+    x = int(input("What's x? "))
+    if is_even(x):
+        print("Even")
+    else:
+        print("Odd")
+
+def is_even(n):
+    if n % 2 == 0:
+        return True
+    else:
+        return False
+
+main()
