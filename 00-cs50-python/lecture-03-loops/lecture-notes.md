@@ -10,7 +10,11 @@ While rather leaves us the particulars of how we express ourselves to do somethi
 While is a construct that allows me to ask a question again and again.
 
 
-2 Infinite loops and control
+2 INFINITE LOOPS AND CONTROL
+If I'm initializing i to three—that is, setting it equal to three on line one—then I'm asking the question: while i does not equal zero—and that's going to be true, because it does not equal zero, it obviously equals three—print "meow".
+The way a while loop works is that the Python interpreter just keeps going back and forth. It goes from line one to line two, then to line three, and then it goes back to line two to ask the question again. If the answer is still true, it goes to line three. It then goes back to line two; if the answer is still true, it goes back to line three. And to your point, if you're never actually changing the value of i—it's always three—you're just going to be looping literally forever, and this is an accidental infinite loop.
+
+
 3 The for loop and iterating over lists
 4 Lists data structure
 5 The range() function
