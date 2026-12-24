@@ -6,3 +6,27 @@ i = 3
 
 while i != 0:
     print("Meow")
+
+
+# Exercise 2 - WHILE - Counting down
+i = 3
+
+while i != 0:
+    print("Meow")
+    i = i - 1
+
+
+# Exercise 3 - WHILE - Counting up
+i = 1
+
+while i <= 3:
+    print("Meow")
+    i = i + 1       # Execution > right to left
+
+
+# Exercise 4 - WHILE - Counting from 0 (convention)
+i = 0
+
+while i < 3:
+    print("Meow")
+    i += 1      # Incrementation syntax (convention) - Instead of i = i + 1
