@@ -16,6 +16,11 @@ The way a while loop works is that the Python interpreter just keeps going back 
 
 For Exercise 4, it's start at 0 but going up to but not through 3. It's a good practice to do it this way.
 
+Both Exercise 3 and Exercise 4 are counting up.
+In both loops, the variable i starts at a lower number and increases by 1 on each pass until it hits the stopping condition:
+• Exercise 3: Starts at 1 and counts up to 3 (1 → 2 → 3), stopping when i becomes 4.
+• Exercise 4: Starts at 0 and counts up to 2 (0 → 1 → 2), stopping when i becomes 3.
+
 
 3 The for loop and iterating over lists
 4 Lists data structure
