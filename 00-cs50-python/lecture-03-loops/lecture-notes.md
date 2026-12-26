@@ -38,7 +38,19 @@ SEARCH FOR: CORNER CASES VS EDGE CASES
 The way to improve Exercise 5 is to avoid manually specify the list of values. For that, it's used a built-in function that already gives the list that we need. The function used is range() that returns a range of values. It expects an input at least one argument. And that number is going to be the number of values you want back. Those values are going to start at zero. The numbers will go up to but not through the number you specify.
 
 
-6 The pythonic underscore discard variable
+6 THE PYTHONIC UNDERSCORE DISCARD VARIABLE
+In Exercise 7, a variable it's been defined but it's not used. And it's necessary logically because Python presumably has to use something for counting. It has to know what it's iterating over. But there's this convention in Python where if you need a variable just because the programming feature requires it to do, some kind of counting or automatic updating but the human doesnt' care about its value; a pythonic improvement would be to name that variable a single underscore (_). It signals to other devs, or yourself later that yes it's a variable but you don't care about its name because you're not using it later. It's just necessary in order to use this feature (the loop in this case).
+
+In Exercise 8, there's another pythonic way of printing something three times. You can print what you want multiply it by the number of times that you want it and you will get back exactly that result.
+
+In Exercise 9, the output is:
+Meow
+Meow
+Meow
+(space)
+Three separate lines, followed by a trailing newline at the end. By default, there's a back slash. That could be resolved by adding end="", after the multiplication. And that would change the newline into nothing, meaning end="" will eliminate that additional blank line.
+
+
 7 Dictionaries and key-value pairs
 8 Lists of dictionaries
 9 Nested loops and abstractions (Mario grid)
