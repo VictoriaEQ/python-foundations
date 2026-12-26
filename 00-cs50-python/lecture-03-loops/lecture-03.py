@@ -56,3 +56,32 @@ for _ in range(3):
 # print("Meow" * 3)             Output: MeowMeowMeow
 print("Meow\n" * 3)           # Output: Meow Meow Meow (three separate lines, followed by a trailing newline at the end)
 print("Meow\n" * 3, end="")   # Output: Meow Meow Meow (only three separate lines, no space after the last line printed)
+
+
+# Exercise 10 - VALIDATING USER INPUT IN A WHILE LOOP
+"""
+n = int(input("What's n? "))
+if n < 0:
+    n = int(input("What's n? "))
+    if n < 0:
+        n = int(input("What's n? "))
+        ......
+"""
+
+# Exercise 11 - VALIDATING USER INPUT IN A WHILE LOOP
+while True:
+    n = int(input("What's n? "))
+    if n < 0:
+        continue
+    else:
+        break
+
+
+# Exercise 12 - VALIDATING USER INPUT IN A WHILE LOOP + ITERATION (FOR)
+while True:
+    n = int(input("What's n? "))
+    if n > 0:
+        break
+
+for _ in range(n):
+    print("Meow")
