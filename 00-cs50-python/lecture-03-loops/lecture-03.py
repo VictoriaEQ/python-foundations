@@ -30,3 +30,8 @@ i = 0
 while i < 3:
     print("Meow")
     i += 1      # Incrementation syntax (convention) - Instead of i = i + 1
+
+
+# Exercise 5 - FOR & LISTS
+for i in [0, 1, 2]:
+    print("Meow")
