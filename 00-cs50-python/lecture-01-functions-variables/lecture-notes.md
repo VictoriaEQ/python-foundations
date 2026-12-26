@@ -302,7 +302,6 @@ RETURNING VALUES FROM FUNCTIONS
 A function does not only has a side effect per se but also has the ability to hand me back a value -recall that the input function returns a value, the string that the user typed in, recall that the int/float function returns a value that was passed into it.
 The keyword 'return' returns a value explicitly.
 
-
 TO RECAP: DIFFERENT TYPES OF DATA
 
 STR > STRINGS
@@ -313,6 +312,8 @@ FLOAT > FLOATING POINT VALUES
 
 BOOL > BOOLEAN VALUE > THEY CAN ONLY BE TRUE OR FALSE
 
+
+-------------------- ADD EXAMPLE OF \n IN EXERCISES ----------------------
 
 MD FORMAT
 **ion:** Put `print("START")`
