@@ -45,3 +45,14 @@ for i in range (3):       # Output: 0, 1, 2
 # Exercise 7 - FOR + RANGE FUNCTION
 for i in range (3):       # Output: Meow, Meow, Meow
     print("Meow")
+
+
+# Exercise 8 - PYTHONIC UNDERSCORE VARIABLE
+for _ in range(3):
+    print("Meow")
+
+
+# Exercise 9 - PYTHONIC PRACTICES
+# print("Meow" * 3)             Output: MeowMeowMeow
+print("Meow\n" * 3)           # Output: Meow Meow Meow (three separate lines, followed by a trailing newline at the end)
+print("Meow\n" * 3, end="")   # Output: Meow Meow Meow (only three separate lines, no space after the last line printed)
