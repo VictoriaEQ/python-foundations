@@ -21,9 +21,19 @@ In both loops, the variable i starts at a lower number and increases by 1 on eac
 • Exercise 3: Starts at 1 and counts up to 3 (1 → 2 → 3), stopping when i becomes 4.
 • Exercise 4: Starts at 0 and counts up to 2 (0 → 1 → 2), stopping when i becomes 3.
 
+3 LISTS DATA STRUCTURE
+It's a way of containing multiple values all in the same variable. It's noted using [].
 
-3 The for loop and iterating over lists
-4 Lists data structure
+4 THE FOR LOOP AND ITERATING OVER LISTS
+It allows to iterate over a list of items.
+FOR simplifies the use of WHILE and it just says if you want a variable like 'i' (a number) and you know in advance how many times you want this loop to execute (three times, for example), we will just specify what it is you want 'i' to take on as values explicitly.
+
+Exercise 5 - This loop will be automatically initialized by Python to be zero, then "meow" will be printed. Then Python will automatically update i to equal 1, and "meow" will be printed. Then Python will automatically update i to be 2, and "meow" will be printed. Because that's it for the values in that list, Python will stop, and it will only "meow" a total of three times.
+What is the list? The list in this program is exactly [0, 1, 2]. Notice the square brackets—those aren't parentheses; those are square brackets that represent a list. That's how you know visually as the programmer, and that's how Python knows as the language, that you intend for that to be a list.
+
+SEARCH FOR: CORNER CASES VS EDGE CASES
+
+
 5 The range() function
 6 The pythonic underscore discard variable
 7 Dictionaries and key-value pairs
