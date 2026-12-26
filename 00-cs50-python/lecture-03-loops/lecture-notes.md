@@ -51,6 +51,27 @@ Meow
 Three separate lines, followed by a trailing newline at the end. By default, there's a back slash. That could be resolved by adding end="", after the multiplication. And that would change the newline into nothing, meaning end="" will eliminate that additional blank line.
 
 
-7 Dictionaries and key-value pairs
-8 Lists of dictionaries
-9 Nested loops and abstractions (Mario grid)
+7 VALIDATING USER INPUT IN A WHILE LOOP
+Using 'continue' and 'break' in a 'while True' Loop
+In Exercise 10, it proposed that instead of repeating the action a number of seted times (three), the program will repeat the action a variable number of times. And the times of repetition will be given by the user. But the problem with this exercise is that you can't infinitely many times keep checking is it negative again and again (until the user gives a positive number).
+
+Exercise 11 - A very common paradigm in Python when you want to get the user input that matched a certain expectation that you have: that it's all positive, that it's all negative or just somethign specific. To achieve that and also validate the user input a 'while' loop is used. There's also the use of keywords to control the loop: 'continue' and 'break'.
+Using a 'while' loop deliberately induces a loop that by default it's going on for ever. And we are going to need a way to breaking out of this loop when we have the number we want. The convention specifyes that inside the loop, it has to have the question you care about (in this case, to ask the user for the number of times the action has to be executed). After that, the program would have to continue to prompt the user again for giving a better answer: the idea is that the code has to stay in the loop, recall the input function and hope that the user gives us a better answer. For that the keyword 'continue' is used, for continuing to stay whithin this loop. If that's not the case, the conditional goes into the 'else' portion of the code and just break out of the loop altogether using another keyword called 'break'. Break will break you out of the most recently begun loop.
+
+Exercise 12 - A more compact version of E11, would be just tighned the code up using if n > 0 and then break. It also combines Input Validation (while) with Iteration (for).
+while True:
+    n = int(input("What's n? "))
+    if n > 0:
+        break
+
+for _ in range(n):
+    print("Meow")
+The first four lines deliberately implement an infinite loop that otherwise by default is going to go forever. But I'm asking a question inside of that loop. After getting an int from the user (on line 2), I'm then checking: is it greater than zero?. If it is, the program will break even though the 'break' is indented twice, still has the effect of breaking out of the most recently begun while loop. Once the user gives you a positive value then we get to line six at which point we do the action that many times, because of lines 6 and 7.
+
+The first part of the code is a very common paradigm in Python when you want to do something again and again but only until the user actually gives a value that you care about.
+
+
+
+8 Dictionaries and key-value pairs
+9 Lists of dictionaries
+10 Nested loops and abstractions (Mario grid)
