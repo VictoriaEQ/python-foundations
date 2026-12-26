@@ -34,7 +34,10 @@ What is the list? The list in this program is exactly [0, 1, 2]. Notice the squa
 SEARCH FOR: CORNER CASES VS EDGE CASES
 
 
-5 The range() function
+5 THE RANGE() FUNCTION
+The way to improve Exercise 5 is to avoid manually specify the list of values. For that, it's used a built-in function that already gives the list that we need. The function used is range() that returns a range of values. It expects an input at least one argument. And that number is going to be the number of values you want back. Those values are going to start at zero. The numbers will go up to but not through the number you specify.
+
+
 6 The pythonic underscore discard variable
 7 Dictionaries and key-value pairs
 8 Lists of dictionaries
