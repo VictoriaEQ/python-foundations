@@ -35,3 +35,13 @@ while i < 3:
 # Exercise 5 - FOR & LISTS
 for i in [0, 1, 2]:
     print("Meow")
+
+
+# Exercise 6 - FOR + RANGE FUNCTION
+for i in range (3):       # Output: 0, 1, 2
+    print(i)
+
+
+# Exercise 7 - FOR + RANGE FUNCTION
+for i in range (3):       # Output: Meow, Meow, Meow
+    print("Meow")
