@@ -71,7 +71,15 @@ The first four lines deliberately implement an infinite loop that otherwise by d
 The first part of the code is a very common paradigm in Python when you want to do something again and again but only until the user actually gives a value that you care about.
 
 
+8 MODULARIZING CODE WITH FUNCTIONS (AND RETURN IN LOOPS)
+While the while loop is still inside get_number(), the real takeaway here is how to break a program into smaller, reusable functions and how return behaves inside a loop.
 
-8 Dictionaries and key-value pairs
-9 Lists of dictionaries
-10 Nested loops and abstractions (Mario grid)
+Exercise 13 - The meow function is going to have a side effect of printing 'Meow'. And the output is always going to be three times Meow because the 3 is hardcoded.
+
+Exercise 14 - The return of a value gives the ability ultimately to return explicitly a value so that the function has not just a side effect necessarily but it actually hands back an actual value to the user.
+If the keyword 'break' is used to get out of the loop but you need to hand back a value from a function, you still have to use the return keyword now explicitly either in the loop as 
+
+
+9 Dictionaries and key-value pairs
+10 Lists of dictionaries
+11 Nested loops and abstractions (Mario grid)
