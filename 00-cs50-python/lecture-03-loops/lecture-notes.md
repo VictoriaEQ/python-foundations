@@ -77,9 +77,15 @@ While the while loop is still inside get_number(), the real takeaway here is how
 Exercise 13 - The meow function is going to have a side effect of printing 'Meow'. And the output is always going to be three times Meow because the 3 is hardcoded.
 
 Exercise 14 - The return of a value gives the ability ultimately to return explicitly a value so that the function has not just a side effect necessarily but it actually hands back an actual value to the user.
-If the keyword 'break' is used to get out of the loop but you need to hand back a value from a function, you still have to use the return keyword now explicitly either in the loop as 
+If the keyword 'break' is used to get out of the loop but you need to hand back a value from a function, you still have to use the return keyword now explicitly either in the loop or outside of the loop but still inside of the function.
 
 
-9 Dictionaries and key-value pairs
-10 Lists of dictionaries
-11 Nested loops and abstractions (Mario grid)
+9 LISTS
+They allow to work with more data, larger data sets.
+If you have a variable, and you want to go inside of that variable and get a specific value, that's to say to indext into the list, square brakets + numbers are used inside the print (Exercise 15). Lists in Python are 0 indexed. The first item on a list is in the location zero.
+
+In Exercise 16 --> Iterating over lists using numbers in Python
+
+10 Dictionaries and key-value pairs
+11 Lists of dictionaries
+12 Nested loops and abstractions (Mario grid)
