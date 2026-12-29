@@ -125,3 +125,18 @@ def meow(n):
         print("Meow")
 
 main()
+
+
+# Exercise 15 - LISTS
+students = ["Student A", "Student B", "Student C"]
+
+print (students[0])
+print (students[1])
+print (students[2])
+
+
+# Exercise 16 - LISTS
+students = ["Student A", "Student B", "Student C"]
+
+for student in students:
+    print(student)
