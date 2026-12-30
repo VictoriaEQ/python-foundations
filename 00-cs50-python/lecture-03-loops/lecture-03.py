@@ -140,3 +140,10 @@ students = ["Student A", "Student B", "Student C"]
 
 for student in students:
     print(student)
+
+
+# Exerucse 17 - LEN FUNCTION
+students = ["Student A", "Student B", "Student C"]
+
+for i in range(len(students)):
+    print(students[i])
