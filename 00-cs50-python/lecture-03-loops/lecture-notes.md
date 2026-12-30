@@ -70,6 +70,8 @@ The first four lines deliberately implement an infinite loop that otherwise by d
 
 The first part of the code is a very common paradigm in Python when you want to do something again and again but only until the user actually gives a value that you care about.
 
+RANGE EXPECTS AN INTERGER. It doesn't take a list of strings, it takes a number and the result is a range of values.
+
 
 8 MODULARIZING CODE WITH FUNCTIONS (AND RETURN IN LOOPS)
 While the while loop is still inside get_number(), the real takeaway here is how to break a program into smaller, reusable functions and how return behaves inside a loop.
@@ -82,10 +84,16 @@ If the keyword 'break' is used to get out of the loop but you need to hand back 
 
 9 LISTS
 They allow to work with more data, larger data sets.
-If you have a variable, and you want to go inside of that variable and get a specific value, that's to say to indext into the list, square brakets + numbers are used inside the print (Exercise 15). Lists in Python are 0 indexed. The first item on a list is in the location zero.
+If you have a variable, and you want to go inside of that variable and get a specific value, that's to say to indext into the list, square brakets + numbers are used inside the print (Exercise 15). Lists in Python are 0 indexed. The first item on a list is in the location zero and so forth.
 
-In Exercise 16 --> Iterating over lists using numbers in Python
+In Exercise 16 --> Iterating over lists using numbers in Python. And there's no need to know in advance how long the actual list is.
 
-10 Dictionaries and key-value pairs
-11 Lists of dictionaries
-12 Nested loops and abstractions (Mario grid)
+
+10 THE LEN FUNCTION
+This function will tell you the length of a list.
+Exercise 17 > It nestes the functions. If I first get the length of the students list (that's going to be three) then I pass that return value as the argument to 'range', that's going to give me back a range of values (0,1,2).
+
+
+11 Dictionaries and key-value pairs
+12 Lists of dictionaries
+13 Nested loops and abstractions (Mario grid)
