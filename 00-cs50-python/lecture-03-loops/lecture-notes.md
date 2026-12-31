@@ -21,8 +21,10 @@ In both loops, the variable i starts at a lower number and increases by 1 on eac
 • Exercise 3: Starts at 1 and counts up to 3 (1 → 2 → 3), stopping when i becomes 4.
 • Exercise 4: Starts at 0 and counts up to 2 (0 → 1 → 2), stopping when i becomes 3.
 
+
 3 LISTS DATA STRUCTURE
 It's a way of containing multiple values all in the same variable. It's noted using [].
+
 
 4 THE FOR LOOP AND ITERATING OVER LISTS
 It allows to iterate over a list of items.
@@ -31,7 +33,7 @@ FOR simplifies the use of WHILE and it just says if you want a variable like 'i'
 Exercise 5 - This loop will be automatically initialized by Python to be zero, then "meow" will be printed. Then Python will automatically update i to equal 1, and "meow" will be printed. Then Python will automatically update i to be 2, and "meow" will be printed. Because that's it for the values in that list, Python will stop, and it will only "meow" a total of three times.
 What is the list? The list in this program is exactly [0, 1, 2]. Notice the square brackets—those aren't parentheses; those are square brackets that represent a list. That's how you know visually as the programmer, and that's how Python knows as the language, that you intend for that to be a list.
 
-SEARCH FOR: CORNER CASES VS EDGE CASES
+SEARCH AND ADD TO THESE NOTES: CORNER CASES VS EDGE CASES
 
 
 5 THE RANGE() FUNCTION
@@ -115,9 +117,19 @@ But the idea is not have to hard code a number: we want to dynamically figure ou
         print(i + 1, students[i])
 
 
+11 DICTIONARIES AND KEY-VALUE PAIRS
+TO REMEMBER: TYPES OF DATA --> INT, STR, FLOAT POINTS VALUES, BOOLS, LISTS. Now we add DICTIONARIES (dicts).
+Python dictionaries are a data structure that allows you to associate one value with another. They use the curly brackets {}
+The format of a dictionary is {KEY : VALUE}
+
+In a dictionary there's two concepts that relate to one another: key and value (something associated with something else). A list is just a set of multiple values but a dictionary is sort of two-dimensional.
+For the exercise, let's think we need to associate a student with the class they attend. It could be resolve with lists at first glance (but eventually the most best practice will be using dictionaries in Exercise 19):
+    students = ["Student A", "Student B", "Student C"]
+    classes = ["Class 1", "Class 2", "Class 3"]
+It this case, whoever is first in the students variable lives in the first value in classes. But is not practical when there are many studentes and classes to track.
+
+In Exercise 19, when print is used and the students is called; it's needed to index into it, to go inside 'students'. What's interesting is whereas lists have locations that are numeric (Student 1 will be 0, Studen 2 will be 1, Student 3 will be 2), dictionaries allow to use actual words as your indices (indexes) to get inside of them.
 
 
-
-11 Dictionaries and key-value pairs
 12 Lists of dictionaries
 13 Nested loops and abstractions (Mario grid)
