@@ -142,8 +142,15 @@ for student in students:
     print(student)
 
 
-# Exerucse 17 - LEN FUNCTION
+# Exercise 17 - LEN FUNCTION
 students = ["Student A", "Student B", "Student C"]
 
 for i in range(len(students)):
     print(students[i])
+
+
+# Exercise 18 - LEN FUNCTION
+students = ["Student A", "Student B", "Student C"]
+
+for i in range(len(students)):
+    print(i + 1, students[i])
