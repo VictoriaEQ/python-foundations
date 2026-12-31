@@ -104,7 +104,18 @@ Review of the FOR loop. In this case:
 It creates a variable called in this case 'i', then asignes 'i' to the first thing in the list. It then automatically assigns 'i' to the next thing in the list. And the same for the third thing in the list. And each time it does all of the indented code underneath. But it won't scale well if we want to do it more times. So 'range' is introduced:
     for i in range(3):
         print("Meow")
-Adding 'range' has the effect of doing the same thing, it retuns a range of values a list of three things really so the behavior is exactly the same.
+Adding 'range' has the effect of doing the same thing, it retuns a range of values a list of three things so the behavior is exactly the same.
+If we examine Exercise 18, it's a combination of the different concepts: I'm still creating a FOR loop, I'm still creating a variable called 'i', I want to do it over a range of values. But how many values? If we use the lenght function and pass to the length funciton the list of values (length purpose is to tell me how long this list is: in this case 3), so that's almost as though before I had something like this (that hard code 3):
+    students = ["A", "B", "C"]
+    for i in range(3):
+        print(i + 1, students[i])
+But the idea is not have to hard code a number: we want to dynamically figure out how many students are in the class. So we compose or nest all this ideas resulting in the next version of the exercise:
+    students = ["A", "B", "C"]
+    for i in range(len(students)):
+        print(i + 1, students[i])
+
+
+
 
 
 11 Dictionaries and key-value pairs
