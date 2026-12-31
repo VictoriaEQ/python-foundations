@@ -93,6 +93,19 @@ In Exercise 16 --> Iterating over lists using numbers in Python. And there's no 
 This function will tell you the length of a list.
 Exercise 17 > It nestes the functions. If I first get the length of the students list (that's going to be three) then I pass that return value as the argument to 'range', that's going to give me back a range of values (0,1,2).
 
+In Exercise 18, remember that print() can take two arguments separated with a space. The code in this exercise allows to have a ranking of the best students with the following output (in three diferent lines):
+1 Hermione
+2 Harry
+3 Ron
+
+Review of the FOR loop. In this case:
+    for i in [0, 1, 2]:
+        print("Meow")
+It creates a variable called in this case 'i', then asignes 'i' to the first thing in the list. It then automatically assigns 'i' to the next thing in the list. And the same for the third thing in the list. And each time it does all of the indented code underneath. But it won't scale well if we want to do it more times. So 'range' is introduced:
+    for i in range(3):
+        print("Meow")
+Adding 'range' has the effect of doing the same thing, it retuns a range of values a list of three things really so the behavior is exactly the same.
+
 
 11 Dictionaries and key-value pairs
 12 Lists of dictionaries
