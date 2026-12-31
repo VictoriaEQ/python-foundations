@@ -154,3 +154,15 @@ students = ["Student A", "Student B", "Student C"]
 
 for i in range(len(students)):
     print(i + 1, students[i])
+
+
+# Exercise 19 - DICTIONARIES
+students = {
+    "Student 1": "Class 1",
+    "Student 2": "Class 2",
+    "Student 3": "Class 3"
+}
+
+print(students["Student 1"])        # Output: Class 1
+print(students["Student 2"])        # Output: Class 2
+print(students["Student 3"])        # Output: Class 3
