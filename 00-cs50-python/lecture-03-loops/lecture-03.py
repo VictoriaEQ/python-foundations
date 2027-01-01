@@ -235,3 +235,105 @@ Student 2, Class 2, Afternoon
 Student 3, Class 3, Night
 Student 4, Class 4, None
 """
+
+
+# Exercise 24 - NESTED LOOPS AND ABSTRACTIONS
+def main():
+    print_column(3)
+
+# Option 1 - print_column()
+def print_column(height):
+    for _ in range(height):
+        print("#")
+
+"""
+Option 2 - print_column()
+def print_column(height):
+    print("#\n" * height, end="")
+"""
+main()
+
+"""
+Output
+#
+#
+#
+"""
+
+
+# Exercise 25 - NESTED LOOPS AND ABSTRACTIONS
+def main():
+    print_row(4)
+
+def print_row(width):
+    print("?" * width)
+
+main()
+
+
+# Exercise 26 - NESTED LOOPS AND ABSTRACTIONS - Option 1
+def main():
+    print_square(3)
+
+def print_square(size):
+
+    # Outer loop - For each row in square
+    # Iterates from 0 to size (0, 1, 2)
+    for i in range(size):
+
+        # Inner loop - For each brick in row
+        # Iterates from 0 to size (0, 1, 2)
+        # Iterates for each brick in a row
+        for j in range(size):
+
+            # Print brick
+            print("#", end="")
+        print()
+
+main()
+
+"""
+Output
+###
+###
+###
+"""
+
+
+# Exercise 27 - NESTED LOOPS AND ABSTRACTIONS - Option 2
+def main():
+    print_square(3)
+
+def print_square(size):
+    for i in range(size):
+        print("#" * size)
+
+main()
+
+"""
+Output
+###
+###
+###
+"""
+
+
+# Exercise 27 - NESTED LOOPS AND ABSTRACTIONS - Option 3
+def main():
+    print_square(3)
+
+def print_square(size):
+    for i in range(size):
+        print_row(size)
+
+def print_row(width):
+    print("#" * width)
+
+main()
+
+"""
+Output
+###
+###
+###
+"""
