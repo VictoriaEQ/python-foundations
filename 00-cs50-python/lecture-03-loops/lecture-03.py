@@ -195,3 +195,43 @@ Student 1, Class 1
 Student 2, Class 2
 Student 3, Class 3
 """
+
+
+# Exercise 22 - LISTS OF DICTIONARIES + NONE
+students = [        # List
+    {"name": "Student 1", "class": "Class 1", "schedule":"Morning"},      # Dictionary 1
+    {"name": "Student 2", "class": "Class 2", "schedule":"Afternoon"},    # Dictionary 2
+    {"name": "Student 3", "class": "Class 3", "schedule":"Night"},        # Dictionary 3
+    {"name": "Student 4", "class": "Class 4", "schedule": None},          # Dictionary 4
+]
+
+for student in students:
+    print(student["name"])
+
+"""
+Output
+Student 1
+Student 2
+Student 3
+Student 4
+"""
+
+
+# Exercise 23 - LISTS OF DICTIONARIES + NONE
+students = [        # List
+    {"name": "Student 1", "class": "Class 1", "schedule":"Morning"},      # Dictionary 1
+    {"name": "Student 2", "class": "Class 2", "schedule":"Afternoon"},    # Dictionary 2
+    {"name": "Student 3", "class": "Class 3", "schedule":"Night"},        # Dictionary 3
+    {"name": "Student 4", "class": "Class 4", "schedule": None},          # Dictionary 4
+]
+
+for student in students:
+    print(student["name"], student["class"], student["schedule"], sep=", ")
+
+"""
+Output
+Student 1, Class 1, Morning
+Student 2, Class 2, Afternoon
+Student 3, Class 3, Night
+Student 4, Class 4, None
+"""
