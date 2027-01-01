@@ -39,6 +39,22 @@ SEARCH AND ADD TO THESE NOTES: CORNER CASES VS EDGE CASES
 5 THE RANGE() FUNCTION
 The way to improve Exercise 5 is to avoid manually specify the list of values. For that, it's used a built-in function that already gives the list that we need. The function used is range() that returns a range of values. It expects an input at least one argument. And that number is going to be the number of values you want back. Those values are going to start at zero. The numbers will go up to but not through the number you specify.
 
+We could analyze it more clearly with the next example.
+Instead of doing this:
+    print("/")
+    print("/")
+    print("/")
+
+    Output:
+    /
+    /
+    /
+
+We could use the range() and the underscore (because there's not an important variable to acknowledge in this case) to produce this version:
+    for _ in range(3):
+        print("/")
+And the output will remain the same.
+
 
 6 THE PYTHONIC UNDERSCORE DISCARD VARIABLE
 In Exercise 7, a variable it's been defined but it's not used. And it's necessary logically because Python presumably has to use something for counting. It has to know what it's iterating over. But there's this convention in Python where if you need a variable just because the programming feature requires it to do, some kind of counting or automatic updating but the human doesnt' care about its value; a pythonic improvement would be to name that variable a single underscore (_). It signals to other devs, or yourself later that yes it's a variable but you don't care about its name because you're not using it later. It's just necessary in order to use this feature (the loop in this case).
@@ -164,4 +180,18 @@ In Exercise 23, the information retrieved is not only the name of the student bu
 SIDE NOTE ABOUT DICTIONARIES - A feature of a dictionary is to get the data quickly and there are functions that you can use to sort the data, sift through it and do very performant operations.
 
 
-13 Nested loops and abstractions (Mario grid)
+13 NESTED LOOPS AND ABSTRACTIONS
+In the spirit of integrating into our discussing the writing of functions of our own, the idea is to begin writing something a little more dynamic and solving more complicated problems ultimately. One of the nice things about functions is that they allow us to not just write code that we can use and reuse, they allow us to create abstractions. An abstraction is a simplification of a potentially more complicated idea.
+
+A function that was created, gives the dev the possibility of changing the underlying implementation details fo them but so long as you don't change the name of the function, its paramenters or what it returns.
+
+'main' doesn't need to know the underlying implementation of print_column() and when that implementation changes.
+
+In Exercise 24 and Exercise 25, we are over engeeniering the solution to these problems by having print_column and print_row. And that's a useful problem solving technique as soon as your world or your problem does not look one-dimensional.
+In Exercise 24 the print is vertical, in Exercise 25 is horizontal so the idea in Exercise 26 is to approach the printing of a 3x3 square.
+
+We have to think that we will need to print the rows and the columns and we have to think not only cyclically (like a loop allows) but I need to think two-dimensionally as well. The logic behind this will be: left-right/top-bottom.
+
+Inside print_square(size), we have the first outer loop:
+    for i in range(size):
+This line represents each of the rows and will ensure no matter what I do next that I can print out 1, 2 and 3 rows.
