@@ -130,6 +130,23 @@ It this case, whoever is first in the students variable lives in the first value
 
 In Exercise 19, when print is used and the students is called; it's needed to index into it, to go inside 'students'. What's interesting is whereas lists have locations that are numeric (Student 1 will be 0, Studen 2 will be 1, Student 3 will be 2), dictionaries allow to use actual words as your indices (indexes) to get inside of them.
 
+Let's scalate things slightly here and transition from looking at the pattern in Exercise 19 (hardcoding values) to printing the values out more dinamically. In Exercise 20, when you use a FOR loop in Python to iterate over a dictionary, by design it iterates over all of the keys. So the only values that will be printed will be the students.
 
-12 Lists of dictionaries
+But we need both the keys and the values printed. Exericse 21 --> For that, we use the name of the key to index into the dictionary.
+We've used this configuration, when 'i' was a number:
+    for i in range(len(students)):
+        print(i + 1, students[i])
+We can also with a dictionary use a string. So if the student's name is the key, then 'students[student]' will go to the first student and get back their class and so forth with the other students.
+    for student in students:
+        print(student, students[student])
+
+When we use a FOR loop with a DICTIONARY, it allows me to set 'student' equal initially to 'Student 1', then the next iteration of the loop, the next cycle sets 'student' equal to 'Student 2' and so forth. That's what the Python interpreter does for you when it sees a FOR loop.
+It's very similar to run a FOR loop over a LIST, but rather than iterate over the numeric location (0,1,2), it iterates over the keys.
+
+
+12 LISTS OF DICTIONARIES
+
+
+
+
 13 Nested loops and abstractions (Mario grid)
