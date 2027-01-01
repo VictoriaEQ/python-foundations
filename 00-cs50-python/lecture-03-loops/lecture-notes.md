@@ -122,6 +122,8 @@ TO REMEMBER: TYPES OF DATA --> INT, STR, FLOAT POINTS VALUES, BOOLS, LISTS. Now 
 Python dictionaries are a data structure that allows you to associate one value with another. They use the curly brackets {}
 The format of a dictionary is {KEY : VALUE}
 
+A dictionary is a collection of values that allows to associate keys with values.
+
 In a dictionary there's two concepts that relate to one another: key and value (something associated with something else). A list is just a set of multiple values but a dictionary is sort of two-dimensional.
 For the exercise, let's think we need to associate a student with the class they attend. It could be resolve with lists at first glance (but eventually the most best practice will be using dictionaries in Exercise 19):
     students = ["Student A", "Student B", "Student C"]
@@ -146,7 +148,20 @@ It's very similar to run a FOR loop over a LIST, but rather than iterate over th
 
 12 LISTS OF DICTIONARIES
 In Exercise 22, more information about each student is added and associated with each of them. In the exercise we will have a list of four students and each of those students is itself a dictionary (a collection of a key:value pairs).
+There are four dictionaries with three pairs of key:value each. The keys are all the same for the four students, but they all have unique values.
 
+The exercise also includes a new special keyword in Python called: None and it represents officially the absence of a value. We could put "" in the schedule key but it could be interpreted as if we forgot to add a value to it. Using None expresses that there wasn't an oversight regarding that value.
+
+The second portion of the exercise, intergrates a FOR loop, that will allow to iterate over the list of students.
+The first line will iterate over every student in the list (four times in this case, because there are four students). The second line will print out the value of the name key. The output is the four names only.
+for student in students:
+    print(student["name"])
+
+In this exercise, we standarized the names of our keys to be 'name', 'class' and 'schedule'. And the values of those keyes can actually be the data (for example: Student 1, Class 1, Morning).
+
+In Exercise 23, the information retrieved is not only the name of the student but also the class they take and their schedule. And that takes place in the second line of the FOR loop.
+
+SIDE NOTE ABOUT DICTIONARIES - A feature of a dictionary is to get the data quickly and there are functions that you can use to sort the data, sift through it and do very performant operations.
 
 
 13 Nested loops and abstractions (Mario grid)
