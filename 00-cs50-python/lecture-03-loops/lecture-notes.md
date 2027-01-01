@@ -145,7 +145,7 @@ It's very similar to run a FOR loop over a LIST, but rather than iterate over th
 
 
 12 LISTS OF DICTIONARIES
-
+In Exercise 22, more information about each student is added and associated with each of them. In the exercise we will have a list of four students and each of those students is itself a dictionary (a collection of a key:value pairs).
 
 
 
