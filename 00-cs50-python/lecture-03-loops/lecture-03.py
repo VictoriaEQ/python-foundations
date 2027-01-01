@@ -166,3 +166,32 @@ students = {
 print(students["Student 1"])        # Output: Class 1
 print(students["Student 2"])        # Output: Class 2
 print(students["Student 3"])        # Output: Class 3
+
+
+# Exercise 20 - FOR LOOP + DICTIONARY - Iterating over dictionaries
+students = {
+    "Student 1": "Class 1",
+    "Student 2": "Class 2",
+    "Student 3": "Class 3"
+}
+
+for student in students:
+    print(student)                  # Output: Only the keys (students) will be printed.
+
+
+# Exercise 21 - FOR LOOP + DICTIONARY - Iterating over dictionaries
+students = {
+    "Student 1": "Class 1",
+    "Student 2": "Class 2",
+    "Student 3": "Class 3"
+}
+
+for student in students:
+    print(student, students[student], sep=", ")
+
+"""
+Output
+Student 1, Class 1
+Student 2, Class 2
+Student 3, Class 3
+"""
